@@ -7,3 +7,6 @@ updates:
     labels:
       - "dependencies"
       - "automated"
+    ignore:
+      # Pinned by `gh aw compile`; bumping it without recompiling breaks the lock file.
+      - dependency-name: "github/gh-aw-actions/*"
