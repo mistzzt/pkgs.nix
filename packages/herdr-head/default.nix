@@ -5,13 +5,13 @@
   zig_0_16,
 }:
 herdr.overrideAttrs (finalAttrs: prev: {
-  version = "unstable-2026-11-19";
+  version = "unstable-2026-12-05";
 
   src = fetchFromGitHub {
     owner = "herdrdev";
     repo = "herdr";
-    rev = "e8d7d9705a7a2c89cef4dd42079379f05685af87";
-    hash = "sha256-x+DOzoMhorpWTf8yN29g2P6Ha+oSGbaZdV7soxdSmaY=";
+    rev = "fc0f99a5c54e40e60270c4f91c20ebaef03bb924";
+    hash = "sha256-dr4HB98TW5aa687eXU54VY8L8DhXFQRMNlbAT5WOoP0=";
   };
 
   # buildRustPackage reads cargoHash from its original arguments, so overriding
