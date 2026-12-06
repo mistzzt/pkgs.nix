@@ -5,7 +5,7 @@
   jq,
 }:
 writeShellApplication {
-  name = "claude-code-statusline";
+  name = "coding-agent-statusline";
 
   runtimeInputs = [
     coreutils
