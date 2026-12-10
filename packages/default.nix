@@ -1,4 +1,5 @@
 {pkgs}: rec {
+  agy-auth = pkgs.callPackage ./agy-auth {};
   anthropic-skills = pkgs.callPackage ./anthropic-skills {};
   cliproxyapi = pkgs.callPackage ./cliproxyapi {};
   cli-proxy-api-management-center = pkgs.callPackage ./cli-proxy-api-management-center {};
