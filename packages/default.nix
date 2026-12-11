@@ -11,6 +11,7 @@
   herdr-head = pkgs.callPackage ./herdr-head {};
   onscripter-yuri = pkgs.callPackage ./onscripter-yuri {};
   pdfcropmargins = pkgs.callPackage ./pdfcropmargins {popplerUtils = pkgs.poppler-utils;};
+  pigallery2 = pkgs.callPackage ./pigallery2 {};
   personal-skills = pkgs.callPackage ./personal-skills {};
   scripts = pkgs.callPackage ./scripts {};
   simple-english-skills = pkgs.callPackage ./simple-english-skills {};
