@@ -127,4 +127,4 @@ For Build Packages, a repair PR targets the update branch and contains only the 
 
 ## Limits
 
-Do not modify workflows, agent instructions, or unrelated packages, disable checks, weaken hashes, or hardcode versions. Keep an update's version and lock changes. Update no flake input other than `llm-agents`, and do not copy or patch its codex recipe into this repo. Never push directly to an update branch or main, and never merge. In your final output, state the cause and why the action you took fits it.
+Do not modify workflows, agent instructions, or unrelated packages, disable checks, weaken hashes, or hardcode versions. Keep an update's version and lock changes. Do not copy or patch llm-agents.nix's codex recipe into this repo. Never push directly to an update branch or main, and never merge. In your final output, state the cause and why the action you took fits it.
