@@ -1,7 +1,7 @@
 # codex
 
-This package reuses llm-agents.nix's codex recipe (the `llm-agents` flake input) via `.override { versionData = <hashes.json>; }`, so the recipe lives upstream and is not duplicated here. Once upstream's version reaches our pin, `default.nix` returns upstream's package unchanged, which is substitutable from cache.numtide.com.
+llm-agents.nix can lag days behind Codex releases. This package pins a newer release and builds it with llm-agents.nix's recipe: `default.nix` passes our `hashes.json` to the `llm-agents` input's codex package through `.override { versionData = ...; }`, so no recipe code lives here. Once upstream reaches our pin, `default.nix` returns upstream's package unchanged, and cache.numtide.com can substitute it.
 
-`update.py` runs upstream's own `update.py` against our pin inside a writable copy of the locked `llm-agents` input, so the pin is always computed with the recipe that `default.nix` overrides.
+`update.py` reuses upstream's updater as well. That updater rewrites the `hashes.json` beside it and builds `.#codex` from its own flake to learn the cargoHash, so `update.py` runs it in a writable copy of the locked input with our pin swapped in, then copies the result back.
 
-If a new release needs a recipe change, update the `llm-agents` input (`nix flake update llm-agents`) once llm-agents.nix main has it. Do not copy or patch the recipe here.
+When a release needs a recipe change, wait until llm-agents.nix main has it, then run `nix flake update llm-agents`. Do not copy or patch the recipe here.

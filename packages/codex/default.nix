@@ -1,4 +1,3 @@
-# llm-agents.nix's codex recipe, bumped to our pin while upstream lags behind.
 {
   lib,
   upstream,

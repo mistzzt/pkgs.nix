@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Bump our codex pin by running llm-agents.nix's own updater against it.
-
-Runs in a writable copy of the locked llm-agents input, so the pin is computed
-with exactly the recipe that default.nix overrides.
-"""
+"""Update script for codex package, delegating to llm-agents.nix's updater."""
 
 import json
 import shutil
