@@ -30,7 +30,7 @@ sandbox:
     model-fallback: false
     mounts:
       - /nix:/nix:ro
-timeout-minutes: 40
+timeout-minutes: 120
 concurrency:
   group: repair-ci
   cancel-in-progress: false
