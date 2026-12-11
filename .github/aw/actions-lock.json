@@ -1,5 +1,10 @@
 {
   "entries": {
+    "cachix/cachix-action@v17": {
+      "repo": "cachix/cachix-action",
+      "version": "v17",
+      "sha": "38b082610b782e7e93e209c35fd730d399dee866"
+    },
     "github/gh-aw-actions/setup@v1.2.2": {
       "repo": "github/gh-aw-actions/setup",
       "version": "v1.2.2",
