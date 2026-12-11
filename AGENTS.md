@@ -36,8 +36,6 @@ nix shell .#<package-name>
 - Release-based (onscripter-yuri, cli-proxy-api-management-center): tracks GitHub releases, `hashes.json` has `version` field
 - Commit-based (anthropic-skills): tracks latest commit on a branch, `hashes.json` has `rev` field, derivation is just a `fetchFromGitHub` source
 
-**Upstream overrides** (codex): reuses the recipe from the `llm-agents` flake input via `.override { versionData = <our hashes.json>; }` and falls back to upstream's package once upstream reaches our pin. `update.py` runs upstream's own updater inside a writable copy of the locked input, so the recipe stays in llm-agents.nix and is not duplicated here.
-
 **Updater library** (`scripts/updater/`): shared Python utilities used by all `update.py` scripts. Provides `fetch_github_latest_release`, `fetch_github_latest_commit`, `should_update`, `nix_prefetch_github`, `calculate_url_hash`, and `load_hashes`/`save_hashes`.
 
 **CI workflows:**
