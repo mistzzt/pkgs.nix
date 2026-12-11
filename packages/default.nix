@@ -1,8 +1,12 @@
-{pkgs}: rec {
+{
+  pkgs,
+  llm-agents,
+}: rec {
   agy-auth = pkgs.callPackage ./agy-auth {};
   anthropic-skills = pkgs.callPackage ./anthropic-skills {};
   cliproxyapi = pkgs.callPackage ./cliproxyapi {};
   cli-proxy-api-management-center = pkgs.callPackage ./cli-proxy-api-management-center {};
+  codex = pkgs.callPackage ./codex {upstream = llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.codex;};
   codex-plugin-cc = pkgs.callPackage ./codex-plugin-cc {};
   coding-agent-statusline = pkgs.callPackage ./coding-agent-statusline {};
   extract-keyframes = pkgs.callPackage ./extract-keyframes {};
