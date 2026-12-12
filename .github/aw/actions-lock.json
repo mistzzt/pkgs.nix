@@ -1,9 +1,14 @@
 {
   "entries": {
-    "cachix/cachix-action@v17": {
+    "actions/setup-node@v7.2.0": {
+      "repo": "actions/setup-node",
+      "version": "v7.2.0",
+      "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"
+    },
+    "cachix/cachix-action@v18": {
       "repo": "cachix/cachix-action",
-      "version": "v17",
-      "sha": "38b082610b782e7e93e209c35fd730d399dee866"
+      "version": "v18",
+      "sha": "982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d"
     },
     "github/gh-aw-actions/setup@v1.2.2": {
       "repo": "github/gh-aw-actions/setup",

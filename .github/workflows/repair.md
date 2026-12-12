@@ -30,7 +30,7 @@ sandbox:
     model-fallback: false
     mounts:
       - /nix:/nix:ro
-timeout-minutes: 40
+timeout-minutes: 120
 concurrency:
   group: repair-ci
   cancel-in-progress: false
@@ -56,7 +56,7 @@ steps:
         extra-substituters = https://cache.numtide.com
         extra-trusted-public-keys = niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=
   # Read-only: the agent must not hold the push token.
-  - uses: cachix/cachix-action@v17
+  - uses: cachix/cachix-action@v18
     with:
       name: ${{ vars.CACHIX_CACHE_NAME }}
       skipPush: true
