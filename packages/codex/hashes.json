@@ -1,6 +1,6 @@
 {
-  "version": "0.177.1",
-  "hash": "sha256-n6pZ7ZZAmWEpQPSavk2SpHnJ85xKPnItNott/hgXn3A=",
+  "version": "0.177.3",
+  "hash": "sha256-+F6+o65JDjYEDPFZ0GNbDdnQuarpK1mVULhpjVS+3P0=",
   "cargoHash": "sha256-4XOkig02TrRv/AKcyG9YHr28cKuBEi1SM35sNDNWlzA=",
   "librusty_v8": {
     "version": "152.2.0",
