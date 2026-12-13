@@ -20,5 +20,6 @@
   scripts = pkgs.callPackage ./scripts {};
   simple-english-skills = pkgs.callPackage ./simple-english-skills {};
   superpowers-skills = pkgs.callPackage ./superpowers-skills {};
+  vera-eb-skills = pkgs.callPackage ./vera-eb-skills {};
   wyzeapy = pkgs.python3Packages.callPackage ./wyzeapy {};
 }
