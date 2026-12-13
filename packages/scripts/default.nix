@@ -16,7 +16,7 @@
 }: let
   shellScripts = {
     extract-and-strip = [arxiv-latex-cleaner coreutils findutils getopt gnugrep gnused gnutar unzip];
-    git-prune-local = [git];
+    git-done = [git];
     rcode = [coreutils hostname];
     forward = [];
     rcp = [coreutils hostname];
