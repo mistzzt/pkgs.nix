@@ -70,15 +70,18 @@ print_line() {
 }
 
 render_claude() {
-  local tokens extra="" effort duration_ms
+  local tokens extra="" effort duration_ms duration=""
   tokens=$(field '.context_window.current_usage | (.input_tokens // 0) + (.cache_creation_input_tokens // 0) + (.cache_read_input_tokens // 0)')
   effort=$(field '.effort.level // ""')
   if [ -n "$effort" ]; then extra=" ${MAGENTA}${effort}${RESET}"; fi
   if [ "$(field '.thinking.enabled // false')" = "true" ]; then extra="${extra} ${BLUE}think${RESET}"; fi
-  duration_ms=$(field '.cost.total_duration_ms // 0')
+  duration_ms=$(field '.cost.total_duration_ms // empty')
+  if [ -n "$duration_ms" ]; then
+    duration=" | $((duration_ms / 60000))m $((duration_ms % 60000 / 1000))s"
+  fi
 
   print_line "$extra" "$tokens" \
-    "${YELLOW}$(printf '$%.2f' "$(field '.cost.total_cost_usd // 0')")${RESET} | $((duration_ms / 60000))m $((duration_ms % 60000 / 1000))s"
+    "${YELLOW}$(printf '$%.2f' "$(field '.cost.total_cost_usd // 0')")${RESET}${duration}"
 }
 
 # Prints "<label> <used>% ↻<reset>" for one Antigravity quota bucket, or nothing if absent.

@@ -16,7 +16,6 @@ export default function statusline(pi: ExtensionAPI) {
     if (ctx.mode !== "tui") return;
 
     ctx.ui.setFooter((tui, _theme, footer) => {
-      const started = Date.parse(ctx.sessionManager.getHeader()?.timestamp ?? "") || Date.now();
       let line = "";
       let child: ChildProcess | undefined;
       let disposed = false;
@@ -54,7 +53,7 @@ export default function statusline(pi: ExtensionAPI) {
             current_usage: { input_tokens: usage?.tokens ?? 0 },
             used_percentage: usage?.percent ?? 0,
           },
-          cost: { total_cost_usd: sessionCost(ctx), total_duration_ms: Math.max(0, now - started) },
+          cost: { total_cost_usd: sessionCost(ctx) },
         };
 
         child = execFile("@statusline@", { timeout: 3000 }, (error, stdout) => {
