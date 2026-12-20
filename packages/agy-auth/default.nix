@@ -6,13 +6,13 @@
 }:
 buildGoModule rec {
   pname = "agy-auth";
-  version = "0.5.3";
+  version = "0.5.4";
 
   src = fetchFromGitHub {
     owner = "fikrilal";
     repo = "agy-auth";
     tag = "v${version}";
-    hash = "sha256-eAK1RkwGBbvwgl2CC7Goz5JPZ5o+XYOy6OpTjvSMdno=";
+    hash = "sha256-H05m0JEGl37aeLxEVUVMHF762pVxR1rW0rcWDs50YXs=";
   };
 
   vendorHash = "sha256-VIVAnuLwsd+HvG1wpNT716Zeea7qCtzDKnr5blvVyzs=";
