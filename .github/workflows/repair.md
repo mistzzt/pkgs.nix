@@ -52,14 +52,10 @@ steps:
   - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32
     with:
       set_as_trusted_user: false
+      # Configure both caches in the daemon because the untrusted runner cannot run cachix use.
       extra_nix_config: |
-        extra-substituters = https://cache.numtide.com
-        extra-trusted-public-keys = niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=
-  # Read-only: the agent must not hold the push token.
-  - uses: cachix/cachix-action@v18
-    with:
-      name: ${{ vars.CACHIX_CACHE_NAME }}
-      skipPush: true
+        extra-substituters = https://cache.numtide.com https://mistzzt.cachix.org
+        extra-trusted-public-keys = niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g= mistzzt.cachix.org-1:Ie2vJ/2OCl4D/ifadJLqqd6X3Uj7J2bDqNmw8n1hAJc=
 safe-outputs:
   threat-detection:
     steps:
