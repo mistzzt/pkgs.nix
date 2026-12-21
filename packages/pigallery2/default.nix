@@ -19,16 +19,16 @@
 in
   buildNpmPackage rec {
     pname = "pigallery2";
-    version = "3.8.0";
+    version = "4.0.0";
 
     src = fetchFromGitHub {
       owner = "bpatrik";
       repo = "pigallery2";
       tag = version;
-      hash = "sha256-y8Pf+qRL4Rg5pIHvf9sZ6aJRY5jsKPD3BBmMgLY5kR0=";
+      hash = "sha256-aqb8H5WTqHt43gIydmrrH93P1SzE31AG4bG0usl1HlQ=";
     };
 
-    npmDepsHash = "sha256-D9ljSd/AWkxX/xHMYUSxBidLtYZqW4pVo4OSgJFA6NU=";
+    npmDepsHash = "sha256-DG9g8llY3FECK4DqBByq/FBXmuEaZoCQb0ZARRZXt/g=";
 
     nodejs = nodejs_24;
 
