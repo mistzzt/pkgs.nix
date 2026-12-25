@@ -9,14 +9,14 @@
 }:
 buildPythonPackage rec {
   pname = "wyzeapy";
-  version = "0.9.3";
+  version = "0.10.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "SecKatie";
     repo = "wyzeapy";
     tag = "v${version}";
-    hash = "sha256-nAE/2jzDw/oduT09sMDgR8nTtdT6jsdpVkskUDhzk0w=";
+    hash = "sha256-+pW9HiFnMOpLghe9fXWetHtITdQttbYKFasazCv56dY=";
   };
 
   build-system = [hatchling];
