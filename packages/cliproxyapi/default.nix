@@ -7,13 +7,13 @@
 }:
 buildGoModule.override {go = go_1_27;} rec {
   pname = "cli-proxy-api";
-  version = "8.1.44";
+  version = "8.2.0";
 
   src = fetchFromGitHub {
     owner = "router-for-me";
     repo = "CLIProxyAPI";
     tag = "v${version}";
-    hash = "sha256-s+OSHjVBuMggzj2xDfwfPXMjujSU1Zw3M9zhoMMgdN0=";
+    hash = "sha256-bCxS3qZUJ84hUwqT6lYP8F/4ymo0NHVaGSVEXOjAEwA=";
   };
 
   vendorHash = "sha256-0Z+YLc70yYGHhsEqqLoHCsZe5n9lIFLiRQ+yzejqDfg=";
